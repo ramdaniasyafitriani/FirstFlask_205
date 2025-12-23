@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Terminal Of Cool Devs</title>
+  <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='styles.css') }}">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  
+</head>
+<body>
+  <!-- Lapisan bintang -->
+  <div class="stars"></div>
+  <div class="stars2"></div>
+  <div class="stars3"></div>
+
+  <!-- Form container -->
+  <div class="container">
+    <h1>Terminal Of Cool Devs</h1>
+    <p class="desc">Gaskeun, kirim datanya ke server 🚀</p>
+
+    <form method = "POST">
+      <input type="text" name="nama" placeholder="Enter your codename..." required>
+      <button type="submit">Run Script</button>
+    </form>
+
+    {% if hasil %}
+        <div class="result-box">
+            <p>{{ message }}</p>
+        </div>
+        {% endif %}
+
+  </div>
+</body>
+</html>
